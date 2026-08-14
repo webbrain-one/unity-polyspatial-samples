@@ -1,3 +1,5 @@
+
+
 # visionOS_Unity_ImmersiveApp
 
 This repository explores how to implement visionOS basic features for the immersive mode.
@@ -13,7 +15,7 @@ In this scene, we can manipulate the cubes via both indirect gaze pinch gesture 
   <img src="https://github.com/yuchenz27/visionOS_Unity_SharedSpaceApp/assets/44870300/ab0c3292-482e-47a2-87e9-d664b7c49337" alt="ezgif-1-590094f8b5"/>
 </p>
 
-Use `VisionOSHoeverEffect` and `VisionOSGroundingShadow` to add hover effects and grouding shadows to the cubes.
+Use `VisionOSHoverEffect` and `VisionOSGroundingShadow` to add hover effects and grounding shadows to the cubes.
 
 ## Simple Immersive Space Scene
 
